@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">YouTubeVideoSearch</string>
+    <string name="search_hint">ابحث عن فيديو في يوتيوب...</string>
+    <string name="search_button">بحث</string>
+    <string name="sort_label">الفرز حسب:</string>
+    <string name="duration_label">المدة:</string>
+    <string name="err_empty_query">يرجى إدخال كلمة للبحث أولاً.</string>
+    <string name="err_no_network">لا يوجد اتصال بالإنترنت. يرجى التحقق من الشبكة والمحاولة مرة أخرى.</string>
+    <string name="err_no_results">لم يتم العثور على فيديوهات مطابقة لبحثك.</string>
+    <string name="err_api_key">مفتاح API غير صالح أو مفقود أو تم تجاوز حد الاستخدام.</string>
+    <string name="err_network_fail">حدث خطأ أثناء الاتصال بخدمة يوتيوب. حاول مجدداً.</string>
+    <string name="thumbnail_desc">صورة الفيديو المصغرة</string>
+
+    <string-array name="sort_options_labels">
+        <item>الأكثر صلة (Relevance)</item>
+        <item>الأكثر مشاهدة (View Count)</item>
+        <item>الأعلى تقييماً (Rating)</item>
+        <item>الأحدث (Upload Date)</item>
+    </string-array>
+
+    <string-array name="sort_options_values">
+        <item>relevance</item>
+        <item>viewCount</item>
+        <item>rating</item>
+        <item>date</item>
+    </string-array>
+
+    <string-array name="duration_options_labels">
+        <item>الكل</item>
+        <item>قصير (أقل من 4 دقائق)</item>
+        <item>متوسط (4 - 20 دقيقة)</item>
+        <item>طويل (أكثر من 20 دقيقة)</item>
+    </string-array>
+
+    <string-array name="duration_options_values">
+        <item>any</item>
+        <item>short</item>
+        <item>medium</item>
+        <item>long</item>
+    </string-array>
+</resources>
